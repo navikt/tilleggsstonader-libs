@@ -16,6 +16,7 @@ import org.springframework.web.client.RestClient
 
 @Configuration
 @Import(
+    OAuth2HttpClientConfiguration::class,
     ConsumerIdClientInterceptor::class,
     BearerTokenClientInterceptor::class,
     BearerTokenClientCredentialsClientInterceptor::class,
